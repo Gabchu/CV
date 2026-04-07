@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terrence Gabriel Chu | Cloud & Data Professional</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          "Segoe UI",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        color: #2d3748;
+        line-height: 1.6;
+        background: #f7fafc;
+      }
+      a {
+        color: #3182ce;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .header {
+        background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+        color: #fff;
+        padding: 3rem 1.5rem;
+        text-align: center;
+      }
+      .header-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+      .profile-pic {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid rgba(255, 255, 255, 0.3);
+      }
+      .header h1 {
+        font-size: 2.4rem;
+        font-weight: 700;
+        margin-bottom: 0.3rem;
+      }
+      .header .subtitle {
+        font-size: 1.1rem;
+        opacity: 0.9;
+        margin-bottom: 1rem;
+      }
+      .contact-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1rem;
+        font-size: 0.9rem;
+        opacity: 0.85;
+      }
+      .contact-row a {
+        color: #bee3f8;
+      }
+      .container {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem;
+      }
+      .section {
+        margin-bottom: 2.2rem;
+      }
+      .section-title {
+        font-size: 1.15rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #1a365d;
+        border-bottom: 2px solid #3182ce;
+        padding-bottom: 0.4rem;
+        margin-bottom: 1rem;
+      }
+      .about p {
+        font-size: 0.95rem;
+        color: #4a5568;
+      }
+      .job {
+        margin-bottom: 1.4rem;
+      }
+      .job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-wrap: wrap;
+      }
+      .job-title {
+        font-weight: 600;
+        font-size: 1rem;
+      }
+      .job-company {
+        color: #3182ce;
+        font-weight: 600;
+      }
+      .job-date {
+        font-size: 0.85rem;
+        color: #718096;
+        white-space: nowrap;
+      }
+      .job-type {
+        font-size: 0.8rem;
+        color: #718096;
+        font-style: italic;
+      }
+      .job ul {
+        margin-top: 0.4rem;
+        padding-left: 1.3rem;
+      }
+      .job li {
+        font-size: 0.9rem;
+        color: #4a5568;
+        margin-bottom: 0.2rem;
+      }
+      .skill-group {
+        margin-bottom: 0.8rem;
+      }
+      .skill-label {
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #1a365d;
+      }
+      .skill-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-top: 0.3rem;
+      }
+      .tag {
+        background: #ebf8ff;
+        color: #2b6cb0;
+        padding: 0.2rem 0.6rem;
+        border-radius: 4px;
+        font-size: 0.8rem;
+      }
+      .cert-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.4rem 1.5rem;
+      }
+      .cert-item {
+        font-size: 0.9rem;
+        color: #4a5568;
+      }
+      .cert-item::before {
+        content: "✓ ";
+        color: #38a169;
+        font-weight: 700;
+      }
+      .edu-header {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      .edu-school {
+        font-weight: 600;
+        font-size: 1rem;
+      }
+      .edu-date {
+        font-size: 0.85rem;
+        color: #718096;
+      }
+      .edu-detail {
+        font-size: 0.9rem;
+        color: #4a5568;
+      }
+      .project {
+        margin-bottom: 1rem;
+      }
+      .project-name {
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+      .project p {
+        font-size: 0.9rem;
+        color: #4a5568;
+      }
+      .project-tech {
+        font-size: 0.8rem;
+        color: #718096;
+        margin-top: 0.2rem;
+      }
+      .footer {
+        text-align: center;
+        padding: 1.5rem;
+        font-size: 0.8rem;
+        color: #a0aec0;
+        border-top: 1px solid #e2e8f0;
+      }
+      @media print {
+        .header {
+          background: #1a365d !important;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+        body {
+          background: #fff;
+        }
+      }
+      @media (max-width: 600px) {
+        .header h1 {
+          font-size: 1.8rem;
+        }
+        .cert-grid {
+          grid-template-columns: 1fr;
+        }
+        .job-header {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-content">
+        <img src="profile.jpg" alt="Terrence Gabriel Chu" class="profile-pic" />
+        <div>
+          <h1>Terrence Gabriel Chu</h1>
+          <p class="subtitle">Cloud & M365 Engineer</p>
+          <div class="contact-row">
+            <span>Da'an, Taipei, Taiwan</span><span>•</span>
+            <a href="mailto:terrence408408@gmail.com"
+              >terrence408408@gmail.com</a
+            ><span>•</span>
+            <a href="https://gabchucloud.com" target="_blank"
+              >gabchucloud.com</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="container">
+      <section class="section about">
+        <h2 class="section-title">About</h2>
+        <p>
+          Cloud and Microsoft 365 professional with hands-on experience in AWS
+          infrastructure, data analytics, and Microsoft365 environment.
+          Currently supporting enterprise cloud customers at Amazon and
+          troubleshooting M365 environments at Microsoft. Fluent in English,
+          Mandarin, and Indonesian.
+        </p>
+      </section>
+      <section class="section">
+        <h2 class="section-title">Experience</h2>
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <span class="job-title">Cloud Support Engineer</span> ·
+              <span class="job-company">Amazon (AWS)</span>
+            </div>
+            <span class="job-date">Jun 2025 – Present</span>
+          </div>
+          <ul>
+            <li>
+              Diagnose and resolve 20+ complex cloud infrastructure issues
+              weekly across networking, compute, and storage services for
+              enterprise clients
+            </li>
+            <li>
+              Architect resilient, high-availability infrastructure solutions,
+              reducing customer downtime by proactively identifying root causes
+            </li>
+            <li>
+              Deliver bilingual (English &amp; Mandarin) technical support to
+              global enterprise accounts, specializing in AWS networking
+              services including VPC, Transit Gateway, VPN, and load balancing
+            </li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <span class="job-title">Microsoft 365 Admin Support</span> ·
+              <span class="job-company">Microsoft</span>
+              <span class="job-type">(Freelance)</span>
+            </div>
+            <span class="job-date">Aug 2025 – Present</span>
+          </div>
+          <ul>
+            <li>
+              Troubleshoot and resolve M365 environment issues across Teams,
+              Exchange, Purview, Defender, and more for enterprise tenants
+            </li>
+            <li>
+              Provide bilingual (English &amp; Mandarin) technical support,
+              achieving consistent positive customer satisfaction ratings
+            </li>
+            <li>
+              Collaborate cross-functionally with internal engineering teams to
+              diagnose and remediate complex multi-service issues
+            </li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <span class="job-title">Data Analyst / BI Intern</span> ·
+              <span class="job-company">Dataondemand Taiwan</span>
+            </div>
+            <span class="job-date">2024</span>
+          </div>
+          <ul>
+            <li>
+              Performed end-to-end data cleaning, validation, and analysis on
+              50K+ records, improving dataset accuracy by 15%
+            </li>
+            <li>
+              Built interactive dashboards and data visualizations that informed
+              key business intelligence decisions for 3+ client projects
+            </li>
+            <li>
+              Conducted QA testing on core platform systems and earned
+              Microstrategy Departmental Analyst certification
+            </li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <span class="job-title"
+                >Stock Trader &amp; Marketing Analyst</span
+              >
+              · <span class="job-company">Cuantastic Ltd.</span>
+              <span class="job-type">(Part-Time)</span>
+            </div>
+            <span class="job-date">2022 – Present</span>
+          </div>
+          <ul>
+            <li>
+              Drove a 25% increase in viewer conversion rates through targeted
+              SEO strategies and Facebook Ads campaigns
+            </li>
+            <li>
+              Analyzed market trends and produced 100+ educational social media
+              posts, growing audience engagement
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-grid">
+          <div class="cert-item">
+            AWS Solutions Architect – Associate (SAA-C03)
+          </div>
+          <div class="cert-item">AWS Cloud Practitioner (CLF-C01)</div>
+          <div class="cert-item">Microsoft Power BI Data Analyst (PL-300)</div>
+          <div class="cert-item">Azure Data Fundamentals (DP-900)</div>
+          <div class="cert-item">Microstrategy Departmental Analyst</div>
+          <div class="cert-item">IELTS (2024–2026)</div>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skill-group">
+          <span class="skill-label">AWS Networking &amp; Infrastructure</span>
+          <div class="skill-tags">
+            <span class="tag">VPC</span><span class="tag">Transit Gateway</span
+            ><span class="tag">ELB / ALB / NLB</span
+            ><span class="tag">Network Firewall</span
+            ><span class="tag">Site-to-Site VPN</span
+            ><span class="tag">Client VPN</span><span class="tag">Route53</span
+            ><span class="tag">CloudFront</span
+            ><span class="tag">Direct Connect</span><span class="tag">EC2</span
+            ><span class="tag">S3</span><span class="tag">IAM</span
+            ><span class="tag">Security Groups / NACLs</span
+            ><span class="tag">CI/CD</span><span class="tag">Linux/Bash</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Microsoft 365 &amp; Azure</span>
+          <div class="skill-tags">
+            <span class="tag">Microsoft Teams</span
+            ><span class="tag">Exchange Online</span
+            ><span class="tag">Microsoft Purview</span
+            ><span class="tag">Microsoft Defender</span
+            ><span class="tag">Active Directory</span
+            ><span class="tag">Azure AD / Entra ID</span
+            ><span class="tag">M365 Admin Center</span
+            ><span class="tag">Azure Data Fundamentals</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Data &amp; Machine Learning</span>
+          <div class="skill-tags">
+            <span class="tag">Python</span><span class="tag">Scikit-learn</span
+            ><span class="tag">PyTorch</span><span class="tag">Keras</span
+            ><span class="tag">SQL</span><span class="tag">MySQL</span
+            ><span class="tag">PostgreSQL</span><span class="tag">MSSQL</span
+            ><span class="tag">Power BI</span><span class="tag">Tableau</span
+            ><span class="tag">Microstrategy</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Web Development</span>
+          <div class="skill-tags">
+            <span class="tag">React JS</span><span class="tag">Node JS</span
+            ><span class="tag">Django</span><span class="tag">MongoDB</span
+            ><span class="tag">Git</span><span class="tag">OAuth 2.0</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <span class="skill-label">Languages</span>
+          <div class="skill-tags">
+            <span class="tag">English</span><span class="tag">Mandarin</span
+            ><span class="tag">Indonesian</span>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-header">
+          <span class="edu-school">Shih Chien University</span>
+          <span class="edu-date">2020 – 2024</span>
+        </div>
+        <p class="edu-detail">Bachelor of Information Technology · GPA: 3.3</p>
+        <p
+          class="edu-detail"
+          style="margin-top: 0.3rem; font-size: 0.85rem; color: #718096"
+        >
+          Key courses: Machine Learning (98), Probability &amp; Statistics (98),
+          Linear Algebra (95), Calculus (94), Python Programming (90), Big Data
+          (90)
+        </p>
+      </section>
+      <section class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="project">
+          <span class="project-name"
+            >Cloud Infrastructure – Personal Portfolio</span
+          >
+          <p>
+            Designed a secure website hosted on S3 with Firebase, using Route53
+            for DNS, SSL/TLS for HTTPS, and CloudFront for low-latency delivery.
+          </p>
+          <p class="project-tech">
+            S3 · Firebase · Route53 · CloudFront · SSL/TLS
+          </p>
+        </div>
+        <div class="project">
+          <span class="project-name"
+            >Infant Sleep Safety Detection (Thesis)</span
+          >
+          <p>
+            Built an AI system using MTCNN and Dlib to detect unsafe infant
+            sleeping positions, with Line API notifications to caretakers and
+            Flask-based camera streaming.
+          </p>
+          <p class="project-tech">
+            MTCNN · Dlib · Flask · Line API · Deep Learning
+          </p>
+        </div>
+        <div class="project">
+          <span class="project-name">COVID-19 Data Analysis Dashboard</span>
+          <p>
+            Created multi-metric visualizations of 2023 COVID-19 data for
+            insight extraction using Tableau and MSSQL.
+          </p>
+          <p class="project-tech">Tableau · MSSQL · Data Visualization</p>
+        </div>
+        <div class="project">
+          <span class="project-name">Community Chat Application</span>
+          <p>
+            Built a Discord-like web app with Django, hosted on AWS EC2 with ELB
+            load balancing and OAuth 2.0 authentication.
+          </p>
+          <p class="project-tech">Django · AWS EC2 · ELB · OAuth 2.0</p>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
